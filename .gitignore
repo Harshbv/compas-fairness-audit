@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+.venv/
+backend/.venv/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Next.js build
+.next/
+frontend/.next/
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runs (optional)
+backend/runs/
